@@ -10,7 +10,7 @@
 
 # Welcome to PowerWire
 
-### Independent news, technical insights and practical knowledge for the IBM Power community
+### Independent news, technical insights & practical knowledge for the IBM Power community.
 
 **[Visit PowerWire.uk](https://powerwire.uk)**
 
@@ -127,7 +127,7 @@ Visit our website for:
 
 ### PowerWire
 
-**Informing, educating and connecting the IBM Power community.**
+**Informing, educating & connecting the IBM Power community.**
 
 [PowerWire.uk](https://powerwire.uk)
 
